@@ -30,7 +30,7 @@ es:
 
 en:
   tools: [Value and feasibility matrix, Common use-case template, Spreadsheet or Airtable]
-  title: AI portfolio prioritization
+  title: AI portfolio prioritisation
   tagline: Which AI initiatives to fund first, with an investment order you can defend.
   problem: >-
     There are more AI ideas than budget and people. Each department pushes its own and there is
@@ -38,7 +38,7 @@ en:
   for_whom: [Leadership and investment committees, Transformation offices and PMOs, CIOs, CDOs and CAIOs]
   steps:
     - title: Criteria
-      text: We agree what value and feasibility mean in your organization and how each one is scored.
+      text: We agree what value and feasibility mean in your organisation and how each one is scored.
     - title: Cards
       text: Each initiative is described on a common card so they can be compared.
     - title: Matrix
@@ -48,6 +48,6 @@ en:
   deliverables:
     - Agreed value and feasibility criteria
     - Comparable card for each initiative
-    - Prioritization matrix
+    - Prioritisation matrix
     - Ordered portfolio with the investment sequence
   agent_note: ''

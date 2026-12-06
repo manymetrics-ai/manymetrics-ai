@@ -5,7 +5,7 @@ agent: true
 demo: ai-architecture-design
 
 es:
-  tools: [Agentes de IA, Diagramas C4, "Cloud (Azure, AWS, GCP)", RAG y LLM]
+  tools: [Agentes de IA, Diagramas de arquitectura, "Cloud (Azure, AWS, GCP)", Modelos de IA y búsqueda en documentos]
   title: Diseño de arquitectura de IA
   tagline: Una arquitectura, incluidos sistemas agénticos, que se puede construir, operar y auditar.
   problem: >-
@@ -14,7 +14,7 @@ es:
   for_whom: [Equipos de arquitectura y de datos, CTO y CIO, Responsables de producto con IA]
   steps:
     - title: Contexto
-      text: Recojo requisitos, sistemas actuales, datos disponibles y restricciones regulatorias.
+      text: Recogemos requisitos, sistemas actuales, datos disponibles y restricciones regulatorias.
     - title: Opciones con agentes
       text: Los agentes generan y comparan alternativas de arquitectura con sus costes, riesgos y dependencias.
     - title: Decisión
@@ -23,7 +23,7 @@ es:
       text: Diagramas, decisiones y plan de implantación listos para el equipo que va a construir.
   deliverables:
     - Arquitectura objetivo en diagramas (contexto, contenedores, componentes)
-    - Registro de decisiones de arquitectura (ADR)
+    - Registro de decisiones de arquitectura
     - Matriz de riesgos y controles
     - Plan de implantación por fases
   agent_note: >-
@@ -31,7 +31,7 @@ es:
     final y su justificación las tomamos personas.
 
 en:
-  tools: [AI agents, C4 diagrams, "Cloud (Azure, AWS, GCP)", RAG and LLMs]
+  tools: [AI agents, Architecture diagrams, "Cloud (Azure, AWS, GCP)", AI models and document search]
   title: AI architecture design
   tagline: An architecture, agentic systems included, that you can build, run and audit.
   problem: >-
@@ -40,16 +40,16 @@ en:
   for_whom: [Architecture and data teams, CTOs and CIOs, AI product owners]
   steps:
     - title: Context
-      text: I gather requirements, current systems, available data and regulatory constraints.
+      text: We gather requirements, current systems, available data and regulatory constraints.
     - title: Agent-generated options
       text: Agents generate and compare architecture options with their costs, risks and dependencies.
     - title: Decision
-      text: We choose one option together and I record why the others were discarded.
+      text: We choose one option together and record why the others were discarded.
     - title: Handover
       text: Diagrams, decisions and an implementation plan ready for the team that will build it.
   deliverables:
     - Target architecture diagrams (context, containers, components)
-    - Architecture decision records (ADR)
+    - Architecture decision log
     - Risk and control matrix
     - Phased implementation plan
   agent_note: >-

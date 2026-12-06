@@ -5,9 +5,9 @@ agent: false
 demo:
 
 es:
-  tools: [Programa Ejecutivo 16 h, Programa Profesional 40 h, Programa Técnico, Español e inglés]
-  title: Formación manymetrics academy
-  tagline: Programas para quienes deciden, ejecutan y construyen con IA. Individual o in-company.
+  tools: ["Programas por rol: Ejecutivo 16 h, Profesional 40 h, Técnico", Talleres de media jornada y de jornada completa, Formación in-company a medida, Curso en línea por puesto, Presencial o en línea, Español e inglés]
+  title: Formación a medida para equipos
+  tagline: Programas por rol, talleres, formación in-company y cursos en línea, adaptados a tu empresa y tu sector. Presencial o en línea.
   problem: >-
     Has comprado licencias de herramientas de IA, pero el uso es bajo y cada persona las usa a
     su manera, sin criterio común.
@@ -16,7 +16,7 @@ es:
     - title: Diagnóstico
       text: Vemos el punto de partida del grupo y qué tienen que saber hacer al terminar.
     - title: Programa
-      text: Elegimos el programa por rol y lo adapto a tu sector. Ejecutivo (16 h, 5 módulos), Profesional (40 h, 6 módulos) o Técnico (4 módulos, duración por confirmar).
+      text: Elegimos el programa por rol y lo adaptamos a tu sector. Ejecutivo (16 h, 5 módulos), Profesional (40 h, 6 módulos) o Técnico (4 módulos, duración por confirmar).
     - title: Sesiones
       text: Formación práctica con ejercicios sobre problemas reales de tu organización.
     - title: Seguimiento
@@ -28,24 +28,24 @@ es:
   agent_note: ''
 
 en:
-  tools: [Executive program 16 h, Professional program 40 h, Technical program, Spanish and English]
-  title: manymetrics academy training
-  tagline: Programs for people who decide, deliver and build with AI. Individual or in-company.
+  tools: ["Programmes by role: Executive 16 h, Professional 40 h, Technical", Half-day and full-day workshops, Tailored in-company training, Online course per seat, In person or online, Spanish and English]
+  title: Tailored training for teams
+  tagline: Role-based programmes, workshops, in-company training and online courses, adapted to your company and sector. In person or online.
   problem: >-
-    You bought AI tool licenses, but usage is low and everyone uses them their own way, with no
+    You bought AI tool licences, but usage is low and everyone uses them their own way, with no
     shared criteria.
   for_whom: ["General and business management", "Technology, data and innovation (CIO, CDO, CAIO)", "Consulting and transformation", "AI, data or enterprise architecture", "Technical engineering and delivery profiles"]
   steps:
     - title: Diagnosis
       text: We look at where the group starts and what they need to be able to do at the end.
-    - title: Program
-      text: We pick the program by role and I adapt it to your sector. Executive (16 h, 5 modules), Professional (40 h, 6 modules) or Technical (4 modules, duration to be confirmed).
+    - title: Programme
+      text: We pick the programme by role and adapt it to your sector. Executive (16 h, 5 modules), Professional (40 h, 6 modules) or Technical (4 modules, duration to be confirmed).
     - title: Sessions
-      text: Hands-on training with exercises on real problems from your organization.
+      text: Hands-on training with exercises on real problems from your organisation.
     - title: Follow-up
       text: A later review of what was applied and next steps.
   deliverables:
-    - manymetrics academy program by role, individual or in-company
+    - manymetrics academy programme by role, individual or in-company
     - Materials and exercises
     - Closing report with recommendations
   agent_note: ''

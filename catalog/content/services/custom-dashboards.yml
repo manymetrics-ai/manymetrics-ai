@@ -16,7 +16,7 @@ es:
     - title: Preguntas
       text: Definimos qué decisiones tiene que apoyar el dashboard y con qué indicadores.
     - title: Datos
-      text: Conecto las fuentes, documento cada métrica y dejo claro de dónde sale cada número.
+      text: Conectamos las fuentes, documentamos cada métrica y dejamos claro de dónde sale cada número.
     - title: Diseño
       text: Prototipo navegable para validar antes de construir.
     - title: Entrega
@@ -40,7 +40,7 @@ en:
     - title: Questions
       text: We define which decisions the dashboard must support and with which metrics.
     - title: Data
-      text: I connect the sources, document every metric and make clear where each number comes from.
+      text: We connect the sources, document every metric and make clear where each number comes from.
     - title: Design
       text: A clickable prototype to validate before building.
     - title: Handover

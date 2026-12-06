@@ -1,5 +1,5 @@
 <!-- README generado por assets/build.mjs a partir de assets/profile.json. Edita el JSON y vuelve a generar. -->
-<a href="https://manymetrics-ai.github.io/manymetrics-ai/"><img src="assets/hero.svg" width="100%" alt="Giancarlo Peralta Cruzatt. AI Strategist · Enterprise Data Architect"/></a>
+<a href="https://manymetrics-ai.github.io/manymetrics-ai/"><img src="assets/hero.svg" width="100%" alt="Giancarlo Peralta Cruzatt. Enterprise AI Architect · AI Governance · AI Transformation"/></a>
 
 <p align="center">
   <a href="https://www.linkedin.com/company/manymetrics/"><img src="assets/badge-linkedin.svg" height="40" alt="LinkedIn"/></a>
@@ -12,7 +12,7 @@
 
 <img src="assets/section-about.svg" width="100%" alt="About"/>
 
-AI Strategy consultant and Enterprise Data Architect with ~11 years of experience designing and scaling data and AI ecosystems across regulated industries. Focused on aligning AI, data, and business strategy through governed, scalable, and enterprise-ready architectures.
+Enterprise data and AI architect with more than 10 years of experience in regulated industries. Founder of manymetrics.ai. I help leadership teams decide where to invest in AI, train their people and put governance in place, so that AI improves the numbers the business already tracks.
 
 <img src="assets/section-focus.svg" width="100%" alt="Focus areas"/>
 
@@ -20,9 +20,9 @@ AI Strategy consultant and Enterprise Data Architect with ~11 years of experienc
 
 <img src="assets/section-services.svg" width="100%" alt="Services"/>
 
-Eight services along one cycle: **Train → Discover → Prioritize → Govern → Implement**. Many organizations start by training their teams with **manymetrics academy**; when it is time to prioritize, govern and implement, **manymetrics consulting** and the delivery services take over. Pricing is tailored to scope.
+Eight services along one cycle: **Train → Discover → Prioritise → Govern → Implement**, in three lines: **manymetrics academy** (training), **manymetrics consulting** (strategy and governance) and **professional services** (deployment). Many organisations start by training their teams; when it is time to prioritise, govern and deploy, consulting and professional services take over. Pricing is agreed per engagement, at a fixed price.
 
-<img src="assets/services-map.svg" width="100%" alt="Services map: where each service sits between strategy and delivery, and across the Train, Discover, Prioritize, Govern and Implement stages"/>
+<img src="assets/services-map.svg" width="100%" alt="Services map: where each service sits between strategy and delivery, and across the Train, Discover, Prioritise, Govern and Implement stages"/>
 
 <p>
   <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/services/ai-training/"><img src="assets/service-ai-training.svg" width="49%" alt="manymetrics academy"/></a>
@@ -30,7 +30,7 @@ Eight services along one cycle: **Train → Discover → Prioritize → Govern �
 </p>
 
 <p>
-  <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/services/ai-portfolio-prioritization/"><img src="assets/service-ai-portfolio-prioritization.svg" width="49%" alt="AI portfolio prioritization"/></a>
+  <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/services/ai-portfolio-prioritization/"><img src="assets/service-ai-portfolio-prioritization.svg" width="49%" alt="AI portfolio prioritisation"/></a>
   <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/services/ai-governance/"><img src="assets/service-ai-governance.svg" width="49%" alt="AI governance"/></a>
 </p>
 

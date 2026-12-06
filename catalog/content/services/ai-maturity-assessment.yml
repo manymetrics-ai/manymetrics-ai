@@ -20,9 +20,9 @@ es:
     - title: Análisis con agentes
       text: Un sistema de agentes cruza las respuestas, detecta incoherencias entre áreas y puntúa cada dimensión.
     - title: Revisión experta
-      text: Reviso y corrijo el análisis de los agentes antes de que llegue a tus manos.
+      text: Revisamos y corregimos el análisis de los agentes antes de que llegue a tus manos.
     - title: Informe y sesión
-      text: Entrego el informe y lo presentamos juntos al equipo directivo.
+      text: Entregamos el informe y lo presentamos juntos al equipo directivo.
   deliverables:
     - Puntuación de madurez por dimensión y por área
     - Mapa de brechas con prioridades
@@ -31,15 +31,15 @@ es:
     - Informe ejecutivo para el comité de dirección
   agent_note: >-
     Los agentes hacen el trabajo repetitivo (consolidar respuestas, comparar áreas, redactar el
-    primer borrador). Las conclusiones las firmo yo.
+    primer borrador). Las conclusiones las firma una persona, no un agente.
 
 en:
   tools: [Online questionnaire, AI agents, Python, Web and PDF report]
   title: AI maturity assessment
-  tagline: Where your organization stands today, which use cases are real and what to do first.
+  tagline: Where your organisation stands today, which use cases are real and what to do first.
   problem: >-
     You have AI initiatives scattered across departments, but nobody can say with data where the
-    organization stands or where to start.
+    organisation stands or where to start.
   for_whom: [CEOs and transformation committees, CIOs, CDOs and CAIOs, Heads of innovation]
   steps:
     - title: Questionnaire
@@ -47,9 +47,9 @@ en:
     - title: Agent analysis
       text: A multi-agent system cross-checks answers, flags inconsistencies between departments and scores each dimension.
     - title: Expert review
-      text: I review and correct the agents' analysis before it reaches you.
+      text: We review and correct the agents' analysis before it reaches you.
     - title: Report and session
-      text: I deliver the report and we present it together to the leadership team.
+      text: We deliver the report and present it together to the leadership team.
   deliverables:
     - Maturity score by dimension and department
     - Gap map with priorities
@@ -58,4 +58,4 @@ en:
     - Executive report for the board
   agent_note: >-
     Agents do the repetitive work (consolidating answers, comparing departments, drafting).
-    I sign off on the conclusions.
+    A person, not an agent, signs off on the conclusions.

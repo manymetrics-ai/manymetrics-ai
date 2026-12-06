@@ -6,7 +6,7 @@ agent: true
 demo:
 
 es:
-  tools: [Repositorio en Markdown, Taxonomía y ontología ligera, Búsqueda semántica (RAG), Agentes revisores]
+  tools: [Documentos en formato abierto, Clasificación y vocabulario común, Búsqueda por significado con cita de la fuente, Agentes revisores]
   title: Sistema de conocimiento
   tagline: Lo que sabe tu organización, ordenado, gobernado y listo para que lo usen personas y asistentes de IA.
   problem: >-
@@ -33,9 +33,9 @@ es:
   agent_note: Los agentes clasifican, resumen y enlazan las fuentes; una persona revisa cada síntesis antes de publicarla.
 
 en:
-  tools: [Markdown repository, Taxonomy and lightweight ontology, Semantic search (RAG), Reviewer agents]
+  tools: [Documents in an open format, Shared vocabulary and classification, Search by meaning, with sources cited, Reviewer agents]
   title: Knowledge system
-  tagline: What your organization knows, organized, governed and ready for people and AI assistants to use.
+  tagline: What your organisation knows, organised, governed and ready for people and AI assistants to use.
   problem: >-
     Knowledge is scattered across documents, emails, slide decks and the experience of a few people.
     It is hard to find, work gets repeated and AI assistants answer with incomplete or outdated
@@ -57,4 +57,4 @@ en:
     - Query assistant connected to the base (pilot)
     - "Governance model: owners, review and permissions"
     - Usage and maintenance guide
-  agent_note: Agents classify, summarize and link the sources; a person reviews every summary before it is published.
+  agent_note: Agents classify, summarise and link the sources; a person reviews every summary before it is published.

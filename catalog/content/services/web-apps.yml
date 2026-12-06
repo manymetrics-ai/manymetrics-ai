@@ -5,7 +5,7 @@ agent: false
 demo:
 
 es:
-  tools: [Astro, JavaScript, Python, APIs de LLM]
+  tools: [Astro, JavaScript, Python, Modelos de IA]
   title: Aplicaciones web
   tagline: Herramientas internas y aplicaciones con IA que tu equipo usa de verdad.
   problem: >-
@@ -28,7 +28,7 @@ es:
   agent_note: ''
 
 en:
-  tools: [Astro, JavaScript, Python, LLM APIs]
+  tools: [Astro, JavaScript, Python, AI models]
   title: Web applications
   tagline: Internal tools and AI-powered apps your team actually uses.
   problem: >-

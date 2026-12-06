@@ -24,10 +24,10 @@ links:
 
 es:
   kicker: Enterprise AI Transformation
-  headline: Pocos logran llevar su IA a producción. Yo diseño y gobierno las que operan
+  headline: Formación, consultoría y despliegue para que la IA mejore tus métricas de negocio
   intro: >-
-    Estrategia en el comité. Código en producción. Un único responsable. Optimiza tu inversión en IA
-    con mis servicios de consultoría freelance
+    Una marca y tres líneas: manymetrics academy (formación), manymetrics consulting (estrategia y
+    gobierno) y servicios profesionales. Puedes contratar un servicio o encadenar varios.
   roles: [Arquitecto empresarial de IA, Gobierno de IA, Transformación con IA]
   services_title: Servicios
   services_intro: >-
@@ -37,25 +37,25 @@ es:
   cycle_title: El ciclo
   contact_title: ¿Hablamos?
   contact_text: >-
-    Pide una conversación de 30 minutos, gratuita y sin compromiso: cuéntame tu rol, tu organización y
-    qué quieres resolver, y vemos si puedo ayudarte y cuál sería el primer paso.
-  contact_cta: Escríbeme
+    Pide una conversación de 30 minutos, gratuita y sin compromiso: cuéntanos tu rol, tu organización y
+    qué quieres resolver, y vemos si podemos ayudarte y cuál sería el primer paso.
+  contact_cta: Escríbenos
 
 en:
   kicker: Enterprise AI Transformation
-  headline: Most AI pilots never scale. I architect and govern the ones that do.
+  headline: Training, consulting and deployment so AI improves your business metrics
   intro: >-
-    From boardroom strategy to production-grade systems: one accountable owner, end to end.
-    This catalog lists the services I offer as a freelancer.
+    One brand, three lines: manymetrics academy (training), manymetrics consulting (strategy and
+    governance) and professional services. Book one service or chain several together.
   roles: [Enterprise AI Architect, AI Governance, AI Transformation]
   services_title: Services
   services_intro: >-
-    Eight services along one cycle: train, discover, prioritize, govern and implement. Many
-    organizations start by training their teams with manymetrics academy; when it is time to prioritize,
+    Eight services along one cycle: train, discover, prioritise, govern and implement. Many
+    organisations start by training their teams with manymetrics academy; when it is time to prioritise,
     govern and implement, consulting takes over. Book one on its own or chain several together.
   cycle_title: The cycle
   contact_title: Let's talk
   contact_text: >-
-    Ask for a free 30-minute conversation, with no commitment: tell me your role, your organisation and
-    what you want to solve, and we will see whether I can help and what the first step would be.
-  contact_cta: Email me
+    Ask for a free 30-minute conversation, with no commitment: tell us your role, your organisation and
+    what you want to solve, and we will see whether we can help and what the first step would be.
+  contact_cta: Email us

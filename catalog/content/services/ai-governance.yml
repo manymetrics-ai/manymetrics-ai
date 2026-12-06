@@ -16,9 +16,9 @@ es:
     - title: Inventario
       text: Identificamos los sistemas de IA en uso o en desarrollo, incluidos los de proveedores.
     - title: Clasificación
-      text: Clasifico cada sistema por nivel de riesgo y por tu papel (proveedor, responsable del despliegue).
+      text: Clasificamos cada sistema por nivel de riesgo y por tu papel (proveedor, responsable del despliegue).
     - title: Controles
-      text: Traduzco las obligaciones legales a controles técnicos y organizativos concretos.
+      text: Traducimos las obligaciones legales a controles técnicos y organizativos concretos.
     - title: Modelo de gobierno
       text: Roles, comités, políticas y el proceso para aprobar nuevos casos de uso.
   deliverables:
@@ -40,9 +40,9 @@ en:
     - title: Inventory
       text: We identify the AI systems in use or in development, including third-party ones.
     - title: Classification
-      text: I classify each system by risk level and by your role (provider or deployer).
+      text: We classify each system by risk level and by your role (provider or deployer).
     - title: Controls
-      text: I translate legal obligations into concrete technical and organizational controls.
+      text: We translate legal obligations into concrete technical and organisational controls.
     - title: Governance model
       text: Roles, committees, policies and the process to approve new use cases.
   deliverables:
