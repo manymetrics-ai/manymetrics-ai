@@ -20,12 +20,12 @@ AI Strategy consultant and Enterprise Data Architect with ~11 years of experienc
 
 <img src="assets/section-services.svg" width="100%" alt="Services"/>
 
-Seven services along one cycle: **Train → Discover → Prioritize → Govern → Implement**. Many organizations start by training their teams with **metricex**, my training service; when it is time to prioritize, govern and implement, the consulting services take over. Pricing is tailored to scope.
+Eight services along one cycle: **Train → Discover → Prioritize → Govern → Implement**. Many organizations start by training their teams with **manymetrics academy**; when it is time to prioritize, govern and implement, **manymetrics consulting** and the delivery services take over. Pricing is tailored to scope.
 
 <img src="assets/services-map.svg" width="100%" alt="Services map: where each service sits between strategy and delivery, and across the Train, Discover, Prioritize, Govern and Implement stages"/>
 
 <p>
-  <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/services/ai-training/"><img src="assets/service-ai-training.svg" width="49%" alt="metricex training"/></a>
+  <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/services/ai-training/"><img src="assets/service-ai-training.svg" width="49%" alt="manymetrics academy"/></a>
   <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/services/ai-maturity-assessment/"><img src="assets/service-ai-maturity-assessment.svg" width="49%" alt="AI maturity assessment"/></a>
 </p>
 
@@ -41,7 +41,7 @@ Seven services along one cycle: **Train → Discover → Prioritize → Govern �
 
 <p>
   <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/services/web-apps/"><img src="assets/service-web-apps.svg" width="49%" alt="Web applications"/></a>
-  
+  <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/services/knowledge-system/"><img src="assets/service-knowledge-system.svg" width="49%" alt="Knowledge system"/></a>
 </p>
 
 <p align="center">

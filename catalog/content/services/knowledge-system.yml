@@ -1,0 +1,60 @@
+# Ficha de servicio. Edítala a mano cuando quieras.
+# Nuevo el 06/12/2026 (línea: servicios profesionales de manymetrics.ai).
+order: 8
+phase: implement
+agent: true
+demo:
+
+es:
+  tools: [Repositorio en Markdown, Taxonomía y ontología ligera, Búsqueda semántica (RAG), Agentes revisores]
+  title: Sistema de conocimiento
+  tagline: Lo que sabe tu organización, ordenado, gobernado y listo para que lo usen personas y asistentes de IA.
+  problem: >-
+    El conocimiento está repartido entre documentos, correos, presentaciones y la experiencia de unas
+    pocas personas. Cuesta encontrarlo, se repite trabajo y los asistentes de IA responden con
+    información incompleta o desactualizada.
+  for_whom: [CDO y responsables de datos, Dirección de operaciones y de personas, Oficinas de transformación, Equipos de innovación y de IA]
+  steps:
+    - title: Inventario
+      text: Identificamos las fuentes de conocimiento, quién las usa, quién es su dueño y qué nivel de confidencialidad tienen.
+    - title: Modelo
+      text: Definimos la taxonomía, el vocabulario común, las relaciones entre conceptos y las reglas de nombres y metadatos.
+    - title: Construcción
+      text: Creamos la base de conocimiento con las fuentes prioritarias, síntesis revisadas, conceptos enlazados y un asistente de consulta conectado a ella.
+    - title: Gobierno y uso
+      text: Asignamos dueños, ciclo de revisión y permisos, y formamos al equipo para mantenerla y usarla en su trabajo.
+  deliverables:
+    - Mapa de fuentes y usos del conocimiento
+    - Taxonomía y modelo de conocimiento documentados
+    - Base de conocimiento inicial con las fuentes prioritarias
+    - Asistente de consulta conectado a la base (piloto)
+    - "Modelo de gobierno: dueños, revisión y permisos"
+    - Guía de uso y mantenimiento
+  agent_note: Los agentes clasifican, resumen y enlazan las fuentes; una persona revisa cada síntesis antes de publicarla.
+
+en:
+  tools: [Markdown repository, Taxonomy and lightweight ontology, Semantic search (RAG), Reviewer agents]
+  title: Knowledge system
+  tagline: What your organization knows, organized, governed and ready for people and AI assistants to use.
+  problem: >-
+    Knowledge is scattered across documents, emails, slide decks and the experience of a few people.
+    It is hard to find, work gets repeated and AI assistants answer with incomplete or outdated
+    information.
+  for_whom: [CDOs and data leads, Operations and people leadership, Transformation offices, Innovation and AI teams]
+  steps:
+    - title: Inventory
+      text: We identify the knowledge sources, who uses them, who owns them and how confidential they are.
+    - title: Model
+      text: We define the taxonomy, the shared vocabulary, the relations between concepts and the naming and metadata rules.
+    - title: Build
+      text: We create the knowledge base with the priority sources, reviewed summaries, linked concepts and a query assistant connected to it.
+    - title: Governance and use
+      text: We assign owners, a review cycle and permissions, and train the team to maintain it and use it in their work.
+  deliverables:
+    - Map of knowledge sources and uses
+    - Documented taxonomy and knowledge model
+    - Initial knowledge base with the priority sources
+    - Query assistant connected to the base (pilot)
+    - "Governance model: owners, review and permissions"
+    - Usage and maintenance guide
+  agent_note: Agents classify, summarize and link the sources; a person reviews every summary before it is published.

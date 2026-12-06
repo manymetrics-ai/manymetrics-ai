@@ -67,7 +67,7 @@
       "id": "ai-training",
       "phase": "train",
       "agent": false,
-      "title": "metricex training",
+      "title": "manymetrics academy",
       "line": "Executive 16 h, Professional 40 h and Technical programs.",
       "map": {
         "x": 0.4,
@@ -146,6 +146,18 @@
         "y": 0.93
       },
       "icon": "apps"
+    },
+    {
+      "id": "knowledge-system",
+      "phase": "implement",
+      "agent": true,
+      "title": "Knowledge system",
+      "line": "Your organization's knowledge, governed and ready for AI.",
+      "map": {
+        "x": 0.26,
+        "y": 0.85
+      },
+      "icon": "knowledge"
     }
   ]
 }

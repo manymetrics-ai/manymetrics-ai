@@ -148,6 +148,10 @@ const ICON = {
   prioritize: () => ghost('M8 6H146V92H8ZM77 6V92M8 49H146') + draw('M8 92L146 6', 0, 2.4, 'opacity=".35"')
     + dot(34, 72, .08, 2.6) + dot(52, 62, .12, 2.6) + dot(40, 30, .16, 2.6) + dot(100, 70, .2, 2.6) + dot(96, 34, .24, 3.2) + dot(124, 22, .3, 4.4) + dot(112, 40, .34, 3.4)
     + `<text x="150" y="16" text-anchor="end" class="m" font-size="8" fill="${C.cyan}">PRIORITIZE</text>`,
+  // Sistema de conocimiento: fuentes que se enlazan en un grafo y llegan a un asistente.
+  knowledge: () => ghost('M8 10H40V30H8ZM8 40H40V60H8ZM8 70H40V90H8Z') + ghost('M116 38H146V62H116Z')
+    + draw('M40 20L76 34M40 50L76 34M40 50L78 66M40 80L78 66M76 34L78 66') + draw('M76 34L116 50M78 66L116 50', .25)
+    + dot(76, 34, .12) + dot(78, 66, .18) + dot(116, 50, .32, 4) + `<text x="131" y="76" text-anchor="middle" class="m" font-size="8" fill="${C.cyan}">AI</text>`,
   training: () => ghost('M10 86H144') + draw('M14 80L50 62L84 50L118 30L142 14') + dot(14, 80, .06) + dot(50, 62, .14) + dot(84, 50, .22) + dot(118, 30, .3) + dot(142, 14, .38, 4.4)
     + `<text x="14" y="98" class="m" font-size="9" fill="${C.muted}">EXEC</text><text x="70" y="98" class="m" font-size="9" fill="${C.muted}">PRO</text><text x="118" y="98" class="m" font-size="9" fill="${C.muted}">TECH</text>`,
 };
@@ -248,7 +252,7 @@ ${P.about}
 
 <img src="assets/section-services.svg" width="100%" alt="Services"/>
 
-Seven services along one cycle: **Train → Discover → Prioritize → Govern → Implement**. Many organizations start by training their teams with **metricex**, my training service; when it is time to prioritize, govern and implement, the consulting services take over. Pricing is tailored to scope.
+Eight services along one cycle: **Train → Discover → Prioritize → Govern → Implement**. Many organizations start by training their teams with **manymetrics academy**; when it is time to prioritize, govern and implement, **manymetrics consulting** and the delivery services take over. Pricing is tailored to scope.
 
 <img src="assets/services-map.svg" width="100%" alt="Services map: where each service sits between strategy and delivery, and across the Train, Discover, Prioritize, Govern and Implement stages"/>
 

@@ -6,7 +6,7 @@ demo:
 
 es:
   tools: [Programa Ejecutivo 16 h, Programa Profesional 40 h, Programa Técnico, Español e inglés]
-  title: Formación metricex
+  title: Formación manymetrics academy
   tagline: Programas para quienes deciden, ejecutan y construyen con IA. Individual o in-company.
   problem: >-
     Has comprado licencias de herramientas de IA, pero el uso es bajo y cada persona las usa a
@@ -22,14 +22,14 @@ es:
     - title: Seguimiento
       text: Revisión posterior de lo aplicado y siguientes pasos.
   deliverables:
-    - Programa metricex por rol, individual o in-company
+    - Programa de manymetrics academy por rol, individual o in-company
     - Materiales y ejercicios
     - Informe de cierre con recomendaciones
   agent_note: ''
 
 en:
   tools: [Executive program 16 h, Professional program 40 h, Technical program, Spanish and English]
-  title: metricex training
+  title: manymetrics academy training
   tagline: Programs for people who decide, deliver and build with AI. Individual or in-company.
   problem: >-
     You bought AI tool licenses, but usage is low and everyone uses them their own way, with no
@@ -45,7 +45,7 @@ en:
     - title: Follow-up
       text: A later review of what was applied and next steps.
   deliverables:
-    - metricex program by role, individual or in-company
+    - manymetrics academy program by role, individual or in-company
     - Materials and exercises
     - Closing report with recommendations
   agent_note: ''
