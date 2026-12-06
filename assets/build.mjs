@@ -265,7 +265,7 @@ ${rows.join('\n\n')}
 <img src="assets/section-contact.svg" width="100%" alt="Contact"/>
 
 <p align="center">
-  <a href="mailto:${P.email}"><strong>${P.email}</strong></a>
+  ${P.talk ? `<a href="${P.talk.url}"><strong>${P.talk.label}</strong></a><br/>\n  Tell us your role, your organisation and what you want to solve. In 30 minutes we see whether we can help and what the first step would be.<br/><br/>\n  ` : ''}<a href="mailto:${P.email}">${P.email}</a>
 </p>
 `;
   fs.writeFileSync(path.join(root, 'README.md'), md);

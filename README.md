@@ -6,7 +6,7 @@
   <a href="https://www.credly.com/users/giancarlo-peralta-cruzatt"><img src="assets/badge-credly.svg" height="40" alt="Credly"/></a>
   <a href="https://www.instagram.com/manymetrics_/"><img src="assets/badge-instagram.svg" height="40" alt="Instagram"/></a>
   <a href="https://www.youtube.com/@manymetrics"><img src="assets/badge-youtube.svg" height="40" alt="YouTube"/></a>
-  <a href="mailto:giancarlo@manymetrics.ai"><img src="assets/badge-email.svg" height="40" alt="Email"/></a>
+  <a href="mailto:marketing@manymetrics.ai"><img src="assets/badge-email.svg" height="40" alt="Email"/></a>
   <a href="https://manymetrics-ai.github.io/manymetrics-ai/"><img src="assets/badge-catalog.svg" height="40" alt="Services"/></a>
 </p>
 
@@ -51,5 +51,7 @@ Eight services along one cycle: **Train → Discover → Prioritize → Govern �
 <img src="assets/section-contact.svg" width="100%" alt="Contact"/>
 
 <p align="center">
-  <a href="mailto:giancarlo@manymetrics.ai"><strong>giancarlo@manymetrics.ai</strong></a>
+  <a href="https://www.manymetrics.ai/?lang=en#contacto"><strong>Book a free 30-minute conversation</strong></a><br/>
+  Tell us your role, your organisation and what you want to solve. In 30 minutes we see whether we can help and what the first step would be.<br/><br/>
+  <a href="mailto:marketing@manymetrics.ai">marketing@manymetrics.ai</a>
 </p>

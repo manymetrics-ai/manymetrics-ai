@@ -6,7 +6,8 @@
   "tagline": "Strategic AI Advisory: From Prompt to Product.",
   "location": "Madrid",
   "catalog": "https://manymetrics-ai.github.io/manymetrics-ai/",
-  "email": "giancarlo@manymetrics.ai",
+  "email": "marketing@manymetrics.ai",
+  "talk": {"label": "Book a free 30-minute conversation", "url": "https://www.manymetrics.ai/?lang=en#contacto"},
   "about": "AI Strategy consultant and Enterprise Data Architect with ~11 years of experience designing and scaling data and AI ecosystems across regulated industries. Focused on aligning AI, data, and business strategy through governed, scalable, and enterprise-ready architectures.",
   "social": [
     {

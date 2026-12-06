@@ -4,7 +4,7 @@
 
 name: Giancarlo Peralta Cruzatt
 brand: manymetrics.ai
-email: giancarlo@manymetrics.ai
+email: marketing@manymetrics.ai
 
 links:
   - label: GitHub
@@ -17,6 +17,8 @@ links:
     url: https://www.instagram.com/manymetrics_/
   - label: YouTube
     url: https://www.youtube.com/@manymetrics
+  - label: Conversación de 30 minutos
+    url: https://www.manymetrics.ai/#contacto
   # - label: Agenda una llamada
   #   url: https://calendly.com/...
 
@@ -35,7 +37,8 @@ es:
   cycle_title: El ciclo
   contact_title: ¿Hablamos?
   contact_text: >-
-    Cuéntame qué tienes entre manos y te respondo con una propuesta de alcance. Sin compromiso.
+    Pide una conversación de 30 minutos, gratuita y sin compromiso: cuéntame tu rol, tu organización y
+    qué quieres resolver, y vemos si puedo ayudarte y cuál sería el primer paso.
   contact_cta: Escríbeme
 
 en:
@@ -53,5 +56,6 @@ en:
   cycle_title: The cycle
   contact_title: Let's talk
   contact_text: >-
-    Tell me what you are working on and I will reply with a scoping proposal. No commitment.
+    Ask for a free 30-minute conversation, with no commitment: tell me your role, your organisation and
+    what you want to solve, and we will see whether I can help and what the first step would be.
   contact_cta: Email me
