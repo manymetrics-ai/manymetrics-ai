@@ -252,7 +252,7 @@ ${P.about}
 
 <img src="assets/section-services.svg" width="100%" alt="Services"/>
 
-Eight services along one cycle: **Train → Discover → Prioritise → Govern → Implement**, in three lines: **manymetrics academy** (training), **manymetrics consulting** (strategy and governance) and **professional services** (deployment). Many organisations start by training their teams; when it is time to prioritise, govern and deploy, consulting and professional services take over. Pricing is agreed per engagement, at a fixed price.
+Seven services along one cycle: **Train → Discover → Prioritise → Govern → Implement**, in three lines: **manymetrics academy** (training), **manymetrics consulting** (strategy and governance) and **professional services** (deployment). Many organisations start by training their teams; when it is time to prioritise, govern and deploy, consulting and professional services take over. Pricing is agreed per engagement, at a fixed price.
 
 <img src="assets/services-map.svg" width="100%" alt="Services map: where each service sits between strategy and delivery, and across the Train, Discover, Prioritise, Govern and Implement stages"/>
 

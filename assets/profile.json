@@ -7,7 +7,10 @@
   "location": "Madrid",
   "catalog": "https://manymetrics-ai.github.io/manymetrics-ai/",
   "email": "marketing@manymetrics.ai",
-  "talk": {"label": "Book a free 30-minute conversation", "url": "https://www.manymetrics.ai/?lang=en#contacto"},
+  "talk": {
+    "label": "Book a free 30-minute conversation",
+    "url": "https://www.manymetrics.ai/?lang=en#contacto"
+  },
   "about": "Enterprise data and AI architect with more than 10 years of experience in regulated industries. Founder of manymetrics.ai. I help leadership teams decide where to invest in AI, train their people and put governance in place, so that AI improves the numbers the business already tracks.",
   "social": [
     {
@@ -123,18 +126,6 @@
         "y": 0.93
       },
       "icon": "architect"
-    },
-    {
-      "id": "custom-dashboards",
-      "phase": "implement",
-      "agent": false,
-      "title": "Custom dashboards",
-      "line": "The metrics you decide with, on one screen.",
-      "map": {
-        "x": 0.74,
-        "y": 0.85
-      },
-      "icon": "dashboards"
     },
     {
       "id": "web-apps",

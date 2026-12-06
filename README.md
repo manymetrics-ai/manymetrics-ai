@@ -20,7 +20,7 @@ Enterprise data and AI architect with more than 10 years of experience in regula
 
 <img src="assets/section-services.svg" width="100%" alt="Services"/>
 
-Eight services along one cycle: **Train → Discover → Prioritise → Govern → Implement**, in three lines: **manymetrics academy** (training), **manymetrics consulting** (strategy and governance) and **professional services** (deployment). Many organisations start by training their teams; when it is time to prioritise, govern and deploy, consulting and professional services take over. Pricing is agreed per engagement, at a fixed price.
+Seven services along one cycle: **Train → Discover → Prioritise → Govern → Implement**, in three lines: **manymetrics academy** (training), **manymetrics consulting** (strategy and governance) and **professional services** (deployment). Many organisations start by training their teams; when it is time to prioritise, govern and deploy, consulting and professional services take over. Pricing is agreed per engagement, at a fixed price.
 
 <img src="assets/services-map.svg" width="100%" alt="Services map: where each service sits between strategy and delivery, and across the Train, Discover, Prioritise, Govern and Implement stages"/>
 
@@ -36,12 +36,12 @@ Eight services along one cycle: **Train → Discover → Prioritise → Govern �
 
 <p>
   <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/services/ai-architecture/"><img src="assets/service-ai-architecture.svg" width="49%" alt="AI architecture design"/></a>
-  <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/services/custom-dashboards/"><img src="assets/service-custom-dashboards.svg" width="49%" alt="Custom dashboards"/></a>
+  <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/services/web-apps/"><img src="assets/service-web-apps.svg" width="49%" alt="Web applications"/></a>
 </p>
 
 <p>
-  <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/services/web-apps/"><img src="assets/service-web-apps.svg" width="49%" alt="Web applications"/></a>
   <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/services/knowledge-system/"><img src="assets/service-knowledge-system.svg" width="49%" alt="Knowledge system"/></a>
+  
 </p>
 
 <p align="center">
