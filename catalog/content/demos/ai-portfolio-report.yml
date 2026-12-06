@@ -1,0 +1,94 @@
+# Demo "AI Investment & Strategy Portfolio Report". TODOS LOS DATOS SON FICTICIOS.
+# Puedes cambiar cifras y textos aquí; la página de la demo se regenera sola.
+service: ai-portfolio-prioritization
+kind: portfolio
+currency: "€"
+# value y feasibility de 1 a 10. invest en miles de euros. wave: 1, 2 o 3 (0 si no entra).
+# decision: invest (invertir), pilot (piloto), hold (esperar), stop (descartar).
+# payback en meses (0 si no aplica).
+initiatives:
+  - { id: 1,  value: 8.6, feasibility: 8.1, invest: 85,  payback: 7,  wave: 1, decision: invest, es: Previsión de demanda por almacén, en: Demand forecasting by warehouse }
+  - { id: 2,  value: 7.9, feasibility: 8.6, invest: 60,  payback: 6,  wave: 1, decision: invest, es: Respuesta asistida a incidencias, en: Assisted ticket replies }
+  - { id: 3,  value: 6.2, feasibility: 8.8, invest: 30,  payback: 5,  wave: 1, decision: invest, es: Conciliación de facturas, en: Invoice matching }
+  - { id: 4,  value: 8.8, feasibility: 6.4, invest: 140, payback: 14, wave: 2, decision: invest, es: Optimización de rutas de reparto, en: Delivery route optimisation }
+  - { id: 5,  value: 7.4, feasibility: 6.9, invest: 70,  payback: 11, wave: 2, decision: pilot,  es: Previsión de tesorería, en: Cash forecasting }
+  - { id: 6,  value: 6.8, feasibility: 5.6, invest: 55,  payback: 13, wave: 2, decision: pilot,  es: Precio recomendado por cliente, en: Recommended pricing }
+  - { id: 7,  value: 8.3, feasibility: 3.6, invest: 190, payback: 22, wave: 3, decision: pilot,  es: Agente de pedidos, en: Ordering agent }
+  - { id: 8,  value: 5.1, feasibility: 6.2, invest: 25,  payback: 9,  wave: 3, decision: hold,   es: Asistente de políticas internas, en: Internal policy assistant }
+  - { id: 9,  value: 4.6, feasibility: 3.4, invest: 120, payback: 0,  wave: 0, decision: hold,   es: Inspección visual de mercancía, en: Visual inspection of goods }
+  - { id: 10, value: 3.2, feasibility: 4.4, invest: 80,  payback: 0,  wave: 0, decision: stop,   es: Atención por voz fuera de horario, en: Out-of-hours voice support }
+  - { id: 11, value: 2.6, feasibility: 7.6, invest: 20,  payback: 0,  wave: 0, decision: stop,   es: Análisis de clima laboral, en: Employee survey analysis }
+
+es:
+  title: AI Investment & Strategy Portfolio Report
+  company: Grupo Demo Distribución (ficticio)
+  case: Qué iniciativas de IA financiar, cuánto invertir en cada una y en qué orden, con criterios que dirección puede defender.
+  disclaimer: Demo con datos ficticios. Muestra el formato del entregable que recibes.
+  kpi_evaluated: Iniciativas evaluadas
+  kpi_selected: Financiadas o en piloto
+  kpi_budget: Inversión aprobada
+  kpi_payback: Retorno medio
+  months: meses
+  thousands: mil
+  matrix_title: Valor frente a viabilidad
+  axis_value: Valor para el negocio
+  axis_feasibility: Viabilidad (datos, tecnología, equipo)
+  quadrants: [Apuestas estratégicas, Prioridad, Revisar o descartar, Mejoras rápidas]
+  bubble_label: Tamaño = inversión
+  decisions: { invest: Invertir, pilot: Piloto, hold: Esperar, stop: Descartar }
+  waves_title: Inversión por ola
+  waves: [Ola 1 · T1-T2, Ola 2 · T3-T4, Ola 3 · Año 2]
+  table_title: Cartera priorizada
+  cols: ["#", Iniciativa, Valor, Viabilidad, Inversión, Retorno, Decisión]
+  criteria_title: Criterios de puntuación
+  criteria:
+    - { name: Impacto en métricas, weight: 35 }
+    - { name: Alineación estratégica, weight: 20 }
+    - { name: Calidad de los datos, weight: 20 }
+    - { name: Riesgo regulatorio, weight: 15 }
+    - { name: Capacidad del equipo, weight: 10 }
+  findings_title: Recomendaciones al comité de dirección
+  findings:
+    - title: Financiar ya las tres iniciativas de la Ola 1
+      text: Suman 175 mil euros, se recuperan en menos de 8 meses y usan datos que ya existen.
+    - title: Tratar el agente de pedidos como apuesta, no como proyecto
+      text: Tiene mucho valor pero baja viabilidad. Un piloto acotado de 12 semanas decide si sigue.
+    - title: Descartar dos iniciativas libera 100 mil euros
+      text: La atención por voz y el análisis de clima no mueven ninguna métrica prioritaria este año.
+
+en:
+  title: AI Investment & Strategy Portfolio Report
+  company: Demo Distribution Group (fictional)
+  case: Which AI initiatives to fund, how much to invest in each and in which order, with criteria leadership can defend.
+  disclaimer: Demo with fictional data. It shows the format of the deliverable you receive.
+  kpi_evaluated: Initiatives assessed
+  kpi_selected: Funded or piloted
+  kpi_budget: Approved investment
+  kpi_payback: Average payback
+  months: months
+  thousands: k
+  matrix_title: Value against feasibility
+  axis_value: Business value
+  axis_feasibility: Feasibility (data, technology, team)
+  quadrants: [Strategic bets, Priority, Review or drop, Quick wins]
+  bubble_label: Size = investment
+  decisions: { invest: Invest, pilot: Pilot, hold: Hold, stop: Drop }
+  waves_title: Investment by wave
+  waves: [Wave 1 · Q1-Q2, Wave 2 · Q3-Q4, Wave 3 · Year 2]
+  table_title: Prioritised portfolio
+  cols: ["#", Initiative, Value, Feasibility, Investment, Payback, Decision]
+  criteria_title: Scoring criteria
+  criteria:
+    - { name: Impact on metrics, weight: 35 }
+    - { name: Strategic fit, weight: 20 }
+    - { name: Data quality, weight: 20 }
+    - { name: Regulatory risk, weight: 15 }
+    - { name: Team capacity, weight: 10 }
+  findings_title: Recommendations to the leadership team
+  findings:
+    - title: Fund the three Wave 1 initiatives now
+      text: Together they cost 175 thousand euros, pay back in under 8 months and use data that already exists.
+    - title: Treat the ordering agent as a bet, not a project
+      text: High value but low feasibility. A focused 12-week pilot decides whether it continues.
+    - title: Dropping two initiatives frees 100 thousand euros
+      text: Voice support and survey analysis do not move any priority metric this year.

@@ -1,0 +1,111 @@
+# Demo "AI Operating Model". TODOS LOS DATOS SON FICTICIOS.
+# Puedes cambiar cifras y textos aquí; la página de la demo se regenera sola.
+service: ai-architecture
+kind: operating
+# Modelo elegido entre las opciones (id de "models").
+chosen: fed
+# Nivel de cada capacidad hoy y objetivo (de 1 a 4), mismo orden que en "domains".
+levels:
+  - [[2, 4], [1, 3], [2, 3]]
+  - [[1, 3], [2, 3], [1, 3]]
+  - [[2, 4], [2, 3], [1, 3]]
+  - [[1, 3], [2, 4], [1, 3]]
+# Personas por rol: hoy y a 24 meses (equivalentes a jornada completa).
+team:
+  - [1, 1]
+  - [0, 2]
+  - [1, 3]
+  - [0, 2]
+  - [0, 6]
+
+es:
+  title: AI Operating Model
+  company: Grupo Demo Distribución (ficticio)
+  case: "Cómo se organiza la empresa para llevar la IA a producción y mantenerla: estructura, capacidades, equipo y forma de trabajar."
+  disclaimer: Demo con datos ficticios. Muestra el formato del entregable que recibes.
+  kpis:
+    - { label: Unidades de negocio, value: "5" }
+    - { label: Capacidades evaluadas, value: "12" }
+    - { label: Equipo a 24 meses, value: "14", unit: personas }
+    - { label: Plazo de idea a piloto, value: "8", unit: semanas }
+  model_title: Modelo elegido
+  models:
+    - { id: cen, name: Centralizado, text: "Un único equipo hace todos los casos de uso. Control alto, poca escala." }
+    - { id: fed, name: Federado, text: Un centro de excelencia fija estándares y plataforma; las unidades ejecutan con referentes propios. }
+    - { id: dec, name: Descentralizado, text: "Cada unidad decide y construye por su cuenta. Rápido al principio, difícil de gobernar." }
+  chosen_label: Elegido
+  hub: Centro de excelencia de IA
+  hub_items: [Estándares, Plataforma, Gobierno, Formación]
+  units: [Operaciones, Comercial, Finanzas, Atención al cliente, Personas]
+  spoke_label: Referente de IA en cada unidad
+  capabilities_title: Mapa de capacidades
+  domains:
+    - { name: Estrategia y valor, items: [Gestión de la cartera, Medición del valor, Relación con negocio] }
+    - { name: Personas, items: [Alfabetización en IA, Referentes en negocio, Perfiles especialistas] }
+    - { name: Plataforma y datos, items: [Plataforma de IA, Calidad de datos, Seguridad] }
+    - { name: Entrega y operación, items: [Paso a producción, Seguimiento de modelos, Gestión del cambio] }
+  now_label: Hoy
+  target_label: Objetivo
+  team_title: Equipo del centro de excelencia
+  roles: [Responsable de IA, Producto de IA, Ingeniería de datos e IA, Riesgo y cumplimiento, Referentes en negocio]
+  today_label: Hoy
+  later_label: A 24 meses
+  flow_title: De la idea al valor
+  flow:
+    - { step: Propuesta, owner: Unidad de negocio, time: Continua }
+    - { step: Evaluación, owner: Centro de excelencia, time: 2 semanas }
+    - { step: Aprobación, owner: Comité de IA, time: Mensual }
+    - { step: Piloto, owner: Equipo mixto, time: 6 semanas }
+    - { step: Producción, owner: Plataforma de IA, time: 4 semanas }
+    - { step: Medición, owner: Unidad de negocio, time: Trimestral }
+  phases_title: Evolución del modelo
+  phases:
+    - { when: Meses 0-6, what: "Centro de excelencia pequeño, plataforma básica y dos pilotos" }
+    - { when: Meses 6-12, what: Referentes en cada unidad y proceso de entrada único }
+    - { when: Meses 12-24, what: Las unidades ejecutan; el centro fija estándares y mide }
+
+en:
+  title: AI Operating Model
+  company: Demo Distribution Group (fictional)
+  case: "How the company organises itself to take AI into production and keep it running: structure, capabilities, team and ways of working."
+  disclaimer: Demo with fictional data. It shows the format of the deliverable you receive.
+  kpis:
+    - { label: Business units, value: "5" }
+    - { label: Capabilities assessed, value: "12" }
+    - { label: Team at 24 months, value: "14", unit: people }
+    - { label: Idea to pilot, value: "8", unit: weeks }
+  model_title: Chosen model
+  models:
+    - { id: cen, name: Centralised, text: "One team delivers every use case. High control, little scale." }
+    - { id: fed, name: Federated, text: A centre of excellence sets standards and the platform; business units deliver with their own champions. }
+    - { id: dec, name: Decentralised, text: "Each unit decides and builds on its own. Fast at first, hard to govern." }
+  chosen_label: Chosen
+  hub: AI centre of excellence
+  hub_items: [Standards, Platform, Governance, Training]
+  units: [Operations, Sales, Finance, Customer service, People]
+  spoke_label: An AI champion in every unit
+  capabilities_title: Capability map
+  domains:
+    - { name: Strategy and value, items: [Portfolio management, Value tracking, Business partnering] }
+    - { name: People, items: [AI literacy, Business champions, Specialist roles] }
+    - { name: Platform and data, items: [AI platform, Data quality, Security] }
+    - { name: Delivery and operations, items: [Release to production, Model monitoring, Change management] }
+  now_label: Today
+  target_label: Target
+  team_title: Centre of excellence team
+  roles: [Head of AI, AI product, Data and AI engineering, Risk and compliance, Business champions]
+  today_label: Today
+  later_label: In 24 months
+  flow_title: From idea to value
+  flow:
+    - { step: Proposal, owner: Business unit, time: Ongoing }
+    - { step: Assessment, owner: Centre of excellence, time: 2 weeks }
+    - { step: Approval, owner: AI committee, time: Monthly }
+    - { step: Pilot, owner: Joint team, time: 6 weeks }
+    - { step: Production, owner: AI platform, time: 4 weeks }
+    - { step: Measurement, owner: Business unit, time: Quarterly }
+  phases_title: How the model evolves
+  phases:
+    - { when: Months 0-6, what: "Small centre of excellence, basic platform and two pilots" }
+    - { when: Months 6-12, what: Champions in every unit and a single intake process }
+    - { when: Months 12-24, what: Units deliver; the centre sets standards and measures }

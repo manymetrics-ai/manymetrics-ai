@@ -1,0 +1,110 @@
+# Demo "AI Governance Model". TODOS LOS DATOS SON FICTICIOS.
+# Puedes cambiar cifras y textos aquí; la página de la demo se regenera sola.
+service: ai-governance
+kind: governance
+# Inventario de sistemas de IA por nivel de riesgo (mismo orden que "tiers").
+inventory: [0, 3, 7, 14]
+# Matriz RACI: una fila por decisión, una letra por rol (mismo orden que "roles").
+raci:
+  - [A, R, C, I, C, C]
+  - [I, A, R, C, C, C]
+  - [A, R, C, I, C, I]
+  - [I, I, A, R, C, R]
+  - [I, A, R, C, C, C]
+  - [I, C, A, R, I, I]
+
+es:
+  title: AI Governance Model
+  company: Grupo Demo Distribución (ficticio)
+  case: Quién decide sobre la IA, con qué reglas y cómo se demuestra que se cumplen, alineado con el Reglamento Europeo de IA.
+  disclaimer: Demo con datos ficticios. Muestra el formato del entregable que recibes.
+  kpis:
+    - { label: Sistemas de IA inventariados, value: "24" }
+    - { label: De alto riesgo, value: "3" }
+    - { label: Controles definidos, value: "32" }
+    - { label: Políticas aprobadas, value: "5" }
+  bodies_title: Estructura de gobierno
+  bodies:
+    - { name: Comité de dirección, cadence: Semestral, does: "Aprueba la estrategia de IA, el apetito de riesgo y el presupuesto" }
+    - { name: Comité de IA, cadence: Mensual, does: "Aprueba casos de uso de riesgo alto, revisa incidentes y prioriza la cartera" }
+    - { name: Oficina de IA, cadence: Semanal, does: "Mantiene el inventario, evalúa riesgos y acompaña a los equipos" }
+    - { name: Responsables de caso de uso, cadence: Continua, does: "Operan cada sistema, miden resultados y aplican los controles" }
+  tiers_title: Inventario por nivel de riesgo
+  tiers:
+    - { name: Prohibido, rule: No se despliega }
+    - { name: Alto, rule: "Evaluación de impacto, supervisión humana y registro de actividad" }
+    - { name: Limitado, rule: Aviso de transparencia al usuario }
+    - { name: Mínimo, rule: Registro en el inventario y política de uso }
+  systems: sistemas
+  lifecycle_title: Ciclo de vida con puntos de control
+  stages:
+    - { name: Idea, gate: Registro en el inventario }
+    - { name: Evaluación, gate: Clasificación de riesgo }
+    - { name: Aprobación, gate: Visto bueno del comité }
+    - { name: Producción, gate: Controles activos }
+    - { name: Revisión, gate: Revisión anual o retirada }
+  raci_title: Quién decide qué
+  roles: [Comité de dirección, Comité de IA, Oficina de IA, Responsable del caso, Legal y protección de datos, Seguridad]
+  decisions:
+    - Aprobar la política de IA
+    - Aprobar un caso de uso de riesgo alto
+    - Fijar el apetito de riesgo
+    - Responder a un incidente
+    - Elegir proveedor de modelos
+    - Retirar un sistema de IA
+  raci_legend: R realiza · A aprueba · C consultado · I informado
+  docs_title: Documentos que se entregan
+  docs:
+    - Política de uso de IA
+    - Procedimiento de aprobación de casos de uso
+    - Inventario de sistemas de IA
+    - Matriz de controles
+    - Plan de formación en alfabetización en IA
+
+en:
+  title: AI Governance Model
+  company: Demo Distribution Group (fictional)
+  case: Who decides on AI, under which rules and how compliance is shown, aligned with the EU AI Act.
+  disclaimer: Demo with fictional data. It shows the format of the deliverable you receive.
+  kpis:
+    - { label: AI systems inventoried, value: "24" }
+    - { label: High risk, value: "3" }
+    - { label: Controls defined, value: "32" }
+    - { label: Policies approved, value: "5" }
+  bodies_title: Governance structure
+  bodies:
+    - { name: Executive committee, cadence: Every six months, does: "Approves the AI strategy, risk appetite and budget" }
+    - { name: AI committee, cadence: Monthly, does: "Approves high-risk use cases, reviews incidents and prioritises the portfolio" }
+    - { name: AI office, cadence: Weekly, does: "Keeps the inventory, assesses risk and supports the teams" }
+    - { name: Use case owners, cadence: Ongoing, does: "Run each system, measure results and apply the controls" }
+  tiers_title: Inventory by risk level
+  tiers:
+    - { name: Prohibited, rule: Not deployed }
+    - { name: High, rule: "Impact assessment, human oversight and activity logging" }
+    - { name: Limited, rule: Transparency notice to the user }
+    - { name: Minimal, rule: Inventory entry and use policy }
+  systems: systems
+  lifecycle_title: Lifecycle with control gates
+  stages:
+    - { name: Idea, gate: Inventory entry }
+    - { name: Assessment, gate: Risk classification }
+    - { name: Approval, gate: Committee sign-off }
+    - { name: Production, gate: Controls in place }
+    - { name: Review, gate: Annual review or retirement }
+  raci_title: Who decides what
+  roles: [Executive committee, AI committee, AI office, Use case owner, Legal and data protection, Security]
+  decisions:
+    - Approve the AI policy
+    - Approve a high-risk use case
+    - Set the risk appetite
+    - Respond to an incident
+    - Choose a model provider
+    - Retire an AI system
+  raci_legend: R responsible · A accountable · C consulted · I informed
+  docs_title: Documents delivered
+  docs:
+    - AI use policy
+    - Use case approval procedure
+    - AI system inventory
+    - Control matrix
+    - AI literacy training plan

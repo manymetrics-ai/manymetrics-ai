@@ -2,7 +2,7 @@
 order: 5
 phase: implement
 agent: true
-demo: ai-architecture-design
+demo: ai-operating-model
 
 es:
   tools: [Agentes de IA, Diagramas de arquitectura, "Cloud (Azure, AWS, GCP)", Modelos de IA y búsqueda en documentos]

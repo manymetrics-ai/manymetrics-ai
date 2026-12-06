@@ -2,7 +2,7 @@
 order: 3
 phase: prioritize
 agent: false
-demo:
+demo: ai-portfolio-report
 
 es:
   tools: [Matriz de valor y viabilidad, Ficha común de caso de uso, Hoja de cálculo o Airtable]

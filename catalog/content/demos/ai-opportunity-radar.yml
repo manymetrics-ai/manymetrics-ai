@@ -1,0 +1,100 @@
+# Demo "AI Opportunity Radar". TODOS LOS DATOS SON FICTICIOS.
+# Puedes cambiar cifras y textos aquí; la página de la demo se regenera sola.
+service: ai-maturity-assessment
+kind: radar
+scale_max: 5
+# Preparación de la organización por dimensión (actual y objetivo a 12 meses, de 1 a 5).
+readiness:
+  current: [2.8, 2.1, 2.6, 2.3, 1.7, 2.4]
+  target: [4.0, 3.5, 3.5, 3.5, 3.5, 3.5]
+# Oportunidades: area (id de "areas"), ring (0 ahora, 1 próximo, 2 explorar),
+# impact (1 bajo, 2 medio, 3 alto), effort (1 bajo, 2 medio, 3 alto).
+opportunities:
+  - { area: ops, ring: 0, impact: 3, effort: 1, es: Previsión de demanda por almacén, en: Demand forecasting by warehouse }
+  - { area: cx,  ring: 0, impact: 3, effort: 1, es: Clasificación y respuesta de incidencias de clientes, en: Customer ticket triage and draft replies }
+  - { area: fin, ring: 0, impact: 2, effort: 1, es: Conciliación de facturas de proveedores, en: Supplier invoice matching }
+  - { area: com, ring: 0, impact: 2, effort: 1, es: Resumen de cuentas antes de cada visita, en: Account briefs before each sales visit }
+  - { area: ppl, ring: 0, impact: 1, effort: 1, es: Asistente de políticas internas, en: Internal policy assistant }
+  - { area: buy, ring: 0, impact: 2, effort: 2, es: Lectura automática de ofertas de proveedores, en: Automatic reading of supplier quotes }
+  - { area: ops, ring: 1, impact: 3, effort: 2, es: Optimización de rutas de reparto, en: Delivery route optimisation }
+  - { area: fin, ring: 1, impact: 3, effort: 2, es: Previsión de tesorería a 13 semanas, en: 13-week cash forecasting }
+  - { area: com, ring: 1, impact: 2, effort: 2, es: Precio recomendado por cliente, en: Recommended price per customer }
+  - { area: cx,  ring: 1, impact: 2, effort: 2, es: Detección de clientes en riesgo de baja, en: Churn risk alerts }
+  - { area: buy, ring: 1, impact: 2, effort: 2, es: Alertas de riesgo de proveedor, en: Supplier risk alerts }
+  - { area: ppl, ring: 1, impact: 2, effort: 2, es: Plan de formación por rol, en: Role-based training plans }
+  - { area: ops, ring: 2, impact: 2, effort: 3, es: Inspección visual de mercancía, en: Visual inspection of goods }
+  - { area: com, ring: 2, impact: 3, effort: 3, es: Agente de pedidos para clientes recurrentes, en: Ordering agent for repeat customers }
+  - { area: fin, ring: 2, impact: 1, effort: 2, es: Cierre contable asistido, en: Assisted month-end close }
+  - { area: cx,  ring: 2, impact: 2, effort: 3, es: Atención por voz fuera de horario, en: Out-of-hours voice support }
+  - { area: buy, ring: 2, impact: 1, effort: 3, es: Negociación asistida con proveedores, en: Assisted supplier negotiation }
+  - { area: ppl, ring: 2, impact: 1, effort: 2, es: Análisis de clima laboral, en: Employee survey analysis }
+
+es:
+  title: AI Opportunity Radar
+  company: Grupo Demo Distribución (ficticio)
+  case: Dónde puede la IA mejorar las métricas de negocio, en qué orden y con qué preparación de partida.
+  disclaimer: Demo con datos ficticios. Muestra el formato del entregable que recibes.
+  kpis:
+    - { label: Oportunidades detectadas, value: "18" }
+    - { label: Para empezar ya, value: "6" }
+    - { label: Preparación global, value: "2,3", unit: "/ 5" }
+    - { label: Personas entrevistadas, value: "34" }
+  radar_title: Radar de oportunidades
+  areas: { ops: Operaciones, cx: Atención al cliente, fin: Finanzas, com: Comercial, ppl: Personas, buy: Compras }
+  rings: [Ahora · 0-3 meses, Próximo · 3-9 meses, Explorar · 9-18 meses]
+  impact_label: Tamaño del punto = impacto esperado
+  readiness_title: Preparación de la organización
+  dimensions: [Estrategia, Datos, Tecnología, Personas, Gobierno, Procesos]
+  current_label: Hoy
+  target_label: Objetivo a 12 meses
+  table_title: Las seis oportunidades para empezar
+  cols: [Oportunidad, Área, Impacto, Esfuerzo]
+  levels: [Bajo, Medio, Alto]
+  findings_title: Lo que dice el radar
+  findings:
+    - title: Operaciones y Atención al cliente concentran el impacto a corto plazo
+      text: Tienen datos históricos suficientes y procesos repetitivos. Cuatro de las seis oportunidades inmediatas están aquí.
+    - title: El gobierno es la dimensión más baja
+      text: No hay un proceso para aprobar casos de uso ni registro de las herramientas en uso. Conviene resolverlo antes de pasar a producción.
+    - title: Las oportunidades de Explorar dependen de los datos
+      text: El agente de pedidos y la inspección visual necesitan datos que hoy no se capturan. Hay que empezar a recogerlos ya.
+  next_title: Siguiente paso
+  next:
+    - { when: Semanas 1-4, what: Priorizar las 18 oportunidades por valor y viabilidad con dirección }
+    - { when: Semanas 5-8, what: Definir el modelo de gobierno y el proceso de aprobación }
+    - { when: Semanas 9-12, what: Lanzar dos pilotos de la lista para empezar }
+
+en:
+  title: AI Opportunity Radar
+  company: Demo Distribution Group (fictional)
+  case: Where AI can improve business metrics, in which order, and how ready the organisation is today.
+  disclaimer: Demo with fictional data. It shows the format of the deliverable you receive.
+  kpis:
+    - { label: Opportunities found, value: "18" }
+    - { label: Ready to start now, value: "6" }
+    - { label: Overall readiness, value: "2.3", unit: "/ 5" }
+    - { label: People interviewed, value: "34" }
+  radar_title: Opportunity radar
+  areas: { ops: Operations, cx: Customer service, fin: Finance, com: Sales, ppl: People, buy: Procurement }
+  rings: [Now · 0-3 months, Next · 3-9 months, Explore · 9-18 months]
+  impact_label: Dot size = expected impact
+  readiness_title: Organisational readiness
+  dimensions: [Strategy, Data, Technology, People, Governance, Processes]
+  current_label: Today
+  target_label: 12-month target
+  table_title: The six opportunities to start with
+  cols: [Opportunity, Area, Impact, Effort]
+  levels: [Low, Medium, High]
+  findings_title: What the radar shows
+  findings:
+    - title: Operations and Customer service hold the short-term impact
+      text: They have enough historical data and repetitive processes. Four of the six immediate opportunities sit here.
+    - title: Governance is the weakest dimension
+      text: There is no process to approve use cases and no record of the tools in use. This should be fixed before anything goes live.
+    - title: The Explore opportunities depend on data
+      text: The ordering agent and visual inspection need data that is not captured today. Collection should start now.
+  next_title: Next step
+  next:
+    - { when: Weeks 1-4, what: Prioritise the 18 opportunities by value and feasibility with leadership }
+    - { when: Weeks 5-8, what: Define the governance model and the approval process }
+    - { when: Weeks 9-12, what: Launch two pilots from the start list }

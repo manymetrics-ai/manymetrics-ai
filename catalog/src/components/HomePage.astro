@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Cycle from './Cycle.astro';
 import { getCollection } from 'astro:content';
+import DemoThumb from './demo/DemoThumb.astro';
 import { site, ui, phases, serviceUrl, demoUrl, homeUrl, mailto, type Lang } from '../lib/site';
 
 interface Props { lang: Lang; }
@@ -73,20 +74,16 @@ const withDemo = services.filter((x) => x.data.demo && demos.some((d) => d.id ==
     <section class="demos">
       <div class="wrap">
         <header class="sec-head reveal">
-          <p class="kicker">{lang === 'es' ? 'Entregables con agentes' : 'Agent-built deliverables'}</p>
-          <p class="sec-intro">{lang === 'es'
-            ? 'Así son los informes que generan mis agentes y reviso yo. Datos ficticios, formato real.'
-            : 'This is what the reports my agents generate, and I review, look like. Fictional data, real format.'}</p>
+          <p class="kicker">{s.demos_title}</p>
+          <p class="sec-intro">{s.demos_intro}</p>
         </header>
         <ul class="demo-grid">
           {withDemo.map((x) => (
             <li class="reveal">
               <a class="demo-card" href={demoUrl(lang, x.data.demo!)}>
-                <span class="paper-strip" aria-hidden="true">
-                  {Array.from({ length: 20 }).map((_, i) => <i style={`--v:${[.62,.38,.5,.56,.3,.4,.54,.6,.42,.28,.5,.66,.62,.48,.4,.44,.6,.72,.54,.46][i]}`}></i>)}
-                </span>
-                <span class="mono acc">{t.demo_badge}</span>
-                <h3>{x.data[lang].title}</h3>
+                <DemoThumb kind={demos.find((d) => d.id === x.data.demo)?.data.kind} />
+                <span class="mono acc">{x.data[lang].title}</span>
+                <h3>{demos.find((d) => d.id === x.data.demo)?.data[lang].title}</h3>
                 <span class="more">{t.demo} →</span>
               </a>
             </li>
@@ -152,10 +149,10 @@ const withDemo = services.filter((x) => x.data.demo && demos.some((d) => d.id ==
   @media (max-width: 760px) { .phase { grid-template-columns: 1fr; gap: 1rem; } }
 
   .demos { padding-block: 5rem 2rem; }
-  .demo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.2rem; }
+  .demo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; }
   .demo-card { display: grid; gap: .8rem; padding: 1.6rem; border: 1px solid var(--line); border-radius: 6px; text-decoration: none; background: var(--deep); transition: border-color .25s var(--ease); }
   .demo-card:hover { border-color: var(--accent-soft); }
-  .demo-card h3 { font-size: var(--s2); }
+  .demo-card h3 { font-size: 1.35rem; line-height: 1.2; }
   .acc { color: var(--accent); }
   .paper-strip { display: flex; align-items: end; gap: 4px; height: 90px; padding: 14px; background: var(--paper); border-radius: 4px; }
   .paper-strip i { flex: 1; height: calc(var(--v) * 100%); background: var(--paper-ink); opacity: .85; border-radius: 1px; }

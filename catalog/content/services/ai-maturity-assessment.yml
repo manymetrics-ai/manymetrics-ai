@@ -4,7 +4,7 @@
 order: 2
 phase: discover
 agent: true
-demo: ai-maturity-report
+demo: ai-opportunity-radar
 
 es:
   tools: [Cuestionario online, Agentes de IA, Python, Informe web y PDF]

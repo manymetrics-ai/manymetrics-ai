@@ -1,0 +1,51 @@
+---
+// Miniatura de cada tipo de demo para las tarjetas de la portada.
+interface Props { kind?: string; }
+const { kind } = Astro.props;
+const ink = '#0E2A38', teal = '#00A396', soft = '#9AB4B9', sand = '#C8A97E';
+const rad = (d: number) => (d * Math.PI) / 180;
+const P = (cx: number, cy: number, r: number, d: number) => [cx + r * Math.cos(rad(d)), cy + r * Math.sin(rad(d))];
+const radarDots = [[0, -60, 2], [1, -30, 1], [0, 30, 2], [1, 90, 1], [2, 150, 0], [0, 210, 2], [1, 240, 1], [2, 0, 0], [2, 270, 0], [1, 150, 1]];
+const bubbles = [[230, 40, 14, teal], [260, 58, 10, teal], [205, 62, 9, ink], [120, 38, 13, ink], [110, 92, 10, sand], [150, 104, 8, '#B8C3C5'], [250, 92, 7, teal]];
+---
+<svg class="thumb" viewBox="0 0 320 140" aria-hidden="true">
+  <rect width="320" height="140" rx="4" fill="#F4F1EA" />
+  {kind === 'radar' && (
+    <g>
+      {[60, 42, 24].map((r, i) => <circle cx="160" cy="70" r={r} fill={['#F0F5F4', '#E7EFEE', '#DCE8E7'][i]} />)}
+      {[0, 60, 120, 180, 240, 300].map((d) => { const [x, y] = P(160, 70, 60, d - 90); return <line x1="160" y1="70" x2={x} y2={y} stroke="#fff" stroke-width="2" />; })}
+      <circle cx="160" cy="70" r="11" fill={ink} />
+      {radarDots.map(([ring, d, c]) => { const [x, y] = P(160, 70, [17, 33, 51][ring as number], d as number); return <circle cx={x} cy={y} r={[6, 5, 4][ring as number]} fill={[soft, ink, teal][c as number]} />; })}
+      <rect x="236" y="34" width="56" height="6" rx="2" fill={ink} /><rect x="236" y="48" width="40" height="6" rx="2" fill={soft} /><rect x="236" y="62" width="48" height="6" rx="2" fill={soft} />
+      <rect x="28" y="34" width="50" height="6" rx="2" fill={teal} /><rect x="28" y="48" width="36" height="6" rx="2" fill={soft} />
+    </g>
+  )}
+  {kind === 'portfolio' && (
+    <g>
+      <rect x="80" y="16" width="100" height="56" fill="#EEF3F2" /><rect x="180" y="16" width="100" height="56" fill="#D5F2EF" />
+      <rect x="80" y="72" width="100" height="56" fill="#FAF9F5" /><rect x="180" y="72" width="100" height="56" fill="#EEF3F2" />
+      <rect x="80" y="16" width="200" height="112" fill="none" stroke={ink} />
+      {bubbles.map(([x, y, r, c]) => <circle cx={x} cy={y} r={r} fill={c as string} stroke="#fff" stroke-width="1.5" />)}
+      <rect x="24" y="24" width="40" height="10" fill={teal} /><rect x="24" y="44" width="34" height="10" fill={ink} /><rect x="24" y="64" width="22" height="10" fill={ink} />
+    </g>
+  )}
+  {kind === 'governance' && (
+    <g>
+      {[[110, '#0E2A38'], [140, '#1F4A5C'], [170, '#00756C'], [200, '#00A396']].map(([w, c], i) => (
+        <rect x={110 - (w as number) / 2 + 20} y={18 + i * 27} width={w} height="21" rx="2" fill={c as string} />
+      ))}
+      {[0, 1, 2, 3, 4].map((i) => <rect x={236 + (i % 3) * 22} y={22 + Math.floor(i / 3) * 22} width="18" height="16" rx="2" fill={[ink, teal, '#D5F2EF', '#D5F2EF', teal][i]} />)}
+      <rect x="236" y="76" width="16" height="44" fill="#B3261E" /><rect x="254" y="76" width="24" height="44" fill={sand} /><rect x="280" y="76" width="18" height="44" fill={teal} />
+    </g>
+  )}
+  {kind === 'operating' && (
+    <g>
+      <ellipse cx="160" cy="70" rx="104" ry="46" fill="none" stroke="#C9D5D6" stroke-dasharray="3 4" />
+      {[-90, -18, 54, 126, 198].map((d) => { const [x, y] = P(160, 70, 1, d); const ux = 160 + 104 * (x - 160), uy = 70 + 46 * (y - 70); return (
+        <g><line x1="160" y1="70" x2={ux} y2={uy} stroke={teal} stroke-dasharray="4 3" /><rect x={ux - 22} y={uy - 9} width="44" height="18" rx="3" fill="#fff" stroke={ink} /><circle cx={ux - 13} cy={uy} r="3.5" fill={teal} /></g>
+      ); })}
+      <circle cx="160" cy="70" r="25" fill={ink} /><circle cx="160" cy="70" r="29" fill="none" stroke={teal} />
+    </g>
+  )}
+</svg>
+<style>.thumb { display: block; width: 100%; height: auto; border-radius: 4px; }</style>

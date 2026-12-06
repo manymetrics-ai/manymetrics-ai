@@ -151,5 +151,35 @@
       },
       "icon": "knowledge"
     }
+  ],
+  "deliverables": [
+    {
+      "id": "ai-opportunity-radar",
+      "service": "ai-maturity-assessment",
+      "title": "AI Opportunity Radar",
+      "line": "Where AI can improve your metrics, in which order, and how ready you are today.",
+      "crop": 1330
+    },
+    {
+      "id": "ai-portfolio-report",
+      "service": "ai-portfolio-prioritization",
+      "title": "AI Investment & Strategy Portfolio Report",
+      "line": "Which AI initiatives to fund, how much and in which order.",
+      "crop": 1330
+    },
+    {
+      "id": "ai-governance-model",
+      "service": "ai-governance",
+      "title": "AI Governance Model",
+      "line": "Who decides on AI, under which rules, aligned with the EU AI Act.",
+      "crop": 1330
+    },
+    {
+      "id": "ai-operating-model",
+      "service": "ai-architecture",
+      "title": "AI Operating Model",
+      "line": "How the company organises itself to take AI into production.",
+      "crop": 1330
+    }
   ]
 }

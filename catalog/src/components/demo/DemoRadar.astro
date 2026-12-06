@@ -1,0 +1,122 @@
+---
+// Demo "AI Opportunity Radar": radar de oportunidades por área y horizonte, y preparación de la organización.
+interface Props { lang: 'es' | 'en'; D: any; }
+const { lang, D } = Astro.props;
+const L = D[lang];
+const fmt = (n: number) => n.toLocaleString(lang === 'es' ? 'es-ES' : 'en-GB', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const rad = (deg: number) => (deg * Math.PI) / 180;
+const pt = (cx: number, cy: number, r: number, deg: number) => [cx + r * Math.cos(rad(deg)), cy + r * Math.sin(rad(deg))];
+
+// Radar de oportunidades
+const areaIds = Object.keys(L.areas);
+const W = 900, H = 640, cx = W / 2, cy = H / 2;
+const bands = [46, 122, 198, 264];
+const span = 360 / areaIds.length;
+const ringColor = ['#00A396', '#0E2A38', '#9AB4B9'];
+const ringInk = ['#FFFFFF', '#FFFFFF', '#0E2A38'];
+const opps = D.opportunities.map((o: any, i: number) => ({ ...o, n: i + 1 }));
+const placed = opps.map((o: any) => {
+  const same = opps.filter((p: any) => p.area === o.area && p.ring === o.ring);
+  const k = same.indexOf(o);
+  const a0 = -90 + areaIds.indexOf(o.area) * span;
+  const deg = a0 + ((k + 1) / (same.length + 1)) * span;
+  const r = (bands[o.ring] + bands[o.ring + 1]) / 2;
+  const [x, y] = pt(cx, cy, r, deg);
+  return { ...o, x, y, size: [0, 10, 13.5, 17][o.impact] };
+});
+const sector = (i: number, r0: number, r1: number) => {
+  const a0 = -90 + i * span, a1 = a0 + span;
+  const [x0, y0] = pt(cx, cy, r1, a0), [x1, y1] = pt(cx, cy, r1, a1);
+  const [x2, y2] = pt(cx, cy, r0, a1), [x3, y3] = pt(cx, cy, r0, a0);
+  return `M${x0} ${y0}A${r1} ${r1} 0 0 1 ${x1} ${y1}L${x2} ${y2}A${r0} ${r0} 0 0 0 ${x3} ${y3}Z`;
+};
+
+// Preparación (araña)
+const SW = 520, SH = 430, scx = 260, scy = 212, sR = 138, smax = D.scale_max ?? 5;
+const dims = L.dimensions;
+const ang = (j: number) => -90 + (j * 360) / dims.length;
+const poly = (vals: number[]) => vals.map((v, j) => pt(scx, scy, (v / smax) * sR, ang(j)).map((n) => n.toFixed(1)).join(',')).join(' ');
+const start = opps.filter((o: any) => o.ring === 0);
+---
+<section class="block">
+  <h2>{L.radar_title}</h2>
+  <div class="radar-wrap">
+    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={L.radar_title}>
+      {areaIds.map((_, i) => [0, 1, 2].map((b) => (
+        <path d={sector(i, bands[b], bands[b + 1])} fill={i % 2 ? ['#E6EFEE', '#EEF3F2', '#F5F8F7'][b] : ['#DCE8E7', '#E7EFEE', '#F0F5F4'][b]} stroke="#FFFFFF" stroke-width="2" />
+      )))}
+      <circle cx={cx} cy={cy} r={bands[0] - 4} fill="#0E2A38" />
+      <text x={cx} y={cy + 7} text-anchor="middle" font-size="20" font-weight="700" fill="#00A396">{lang === 'es' ? 'IA' : 'AI'}</text>
+      {[0, 1, 2].map((b) => (
+        <text x={cx - 8} y={cy - bands[b + 1] + 16} text-anchor="end" font-size="10.5" font-weight="600" letter-spacing="1.2" fill={b === 0 ? '#00756C' : '#5E7480'}>{L.rings[b].split(' · ')[0].toUpperCase()}</text>
+      ))}
+      {areaIds.map((id, i) => {
+        const deg = -90 + (i + 0.5) * span;
+        const [x, y] = pt(cx, cy, bands[3] + 24, deg);
+        const c = Math.cos(rad(deg));
+        const anchor = Math.abs(c) < 0.2 ? 'middle' : c > 0 ? 'start' : 'end';
+        return <text x={x} y={y + 5} text-anchor={anchor} font-size="15" font-weight="600" fill="#0E2A38">{L.areas[id]}</text>;
+      })}
+      {placed.map((o: any) => (
+        <g>
+          <title>{`${o.n}. ${o[lang]}`}</title>
+          <circle cx={o.x} cy={o.y} r={o.size} fill={ringColor[o.ring]} stroke="#FFFFFF" stroke-width="2" />
+          <text x={o.x} y={o.y + 4} text-anchor="middle" font-size={o.size > 11 ? 11.5 : 10} font-weight="600" fill={ringInk[o.ring]}>{o.n}</text>
+        </g>
+      ))}
+    </svg>
+    <p class="legend">
+      {L.rings.map((r: string, i: number) => <span><i style={`background:${ringColor[i]}`}></i>{r}</span>)}
+      <span>{L.impact_label}</span>
+    </p>
+  </div>
+</section>
+
+<section class="block grid-2">
+  <div>
+    <h2>{L.table_title}</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th></th><th>{L.cols[0]}</th><th>{L.cols[1]}</th><th>{L.cols[2]}</th><th>{L.cols[3]}</th></tr></thead>
+        <tbody>
+          {start.map((o: any) => (
+            <tr>
+              <td><span class="no" style="background:#00A396">{o.n}</span></td>
+              <td>{o[lang]}</td>
+              <td>{L.areas[o.area]}</td>
+              <td><span class="meter" title={L.levels[o.impact - 1]}>{[1, 2, 3].map((k) => <i class={k <= o.impact ? 'on' : ''}></i>)}</span></td>
+              <td><span class="meter" title={L.levels[o.effort - 1]}>{[1, 2, 3].map((k) => <i class={k <= o.effort ? 'on' : ''}></i>)}</span></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div>
+    <h2>{L.readiness_title}</h2>
+    <svg viewBox={`0 0 ${SW} ${SH}`} role="img" aria-label={L.readiness_title} class="spider">
+      {[1, 2, 3, 4, 5].map((v) => <polygon points={poly(dims.map(() => v))} fill="none" stroke="#D6DFDE" stroke-width="1" />)}
+      {dims.map((_: string, j: number) => { const [x, y] = pt(scx, scy, sR, ang(j)); return <line x1={scx} y1={scy} x2={x} y2={y} stroke="#D6DFDE" />; })}
+      <polygon points={poly(D.readiness.current)} fill="#0E2A38" fill-opacity=".2" stroke="#0E2A38" stroke-width="2" />
+      <polygon points={poly(D.readiness.target)} fill="none" stroke="#00A396" stroke-width="2" stroke-dasharray="5 4" />
+      {D.readiness.current.map((v: number, j: number) => { const [x, y] = pt(scx, scy, (v / smax) * sR, ang(j)); return <circle cx={x} cy={y} r="3.5" fill="#0E2A38" />; })}
+      {dims.map((d: string, j: number) => {
+        const [x, y] = pt(scx, scy, sR + 20, ang(j));
+        const c = Math.cos(rad(ang(j)));
+        const anchor = Math.abs(c) < 0.2 ? 'middle' : c > 0 ? 'start' : 'end';
+        return (
+          <text x={x} y={y + 4} text-anchor={anchor} font-size="15" fill="#0E2A38">
+            <tspan font-weight="600">{d}</tspan>
+            <tspan x={x} dy="17" font-size="13" fill="#5E7480">{fmt(D.readiness.current[j])} → {fmt(D.readiness.target[j])}</tspan>
+          </text>
+        );
+      })}
+    </svg>
+    <p class="legend"><span><i class="sq" style="background:#0E2A38;opacity:.6"></i>{L.current_label}</span><span><i class="ln"></i>{L.target_label}</span></p>
+  </div>
+</section>
+
+<style>
+  .radar-wrap { max-width: 900px; margin-inline: auto; width: 100%; }
+  .spider { max-width: 520px; margin-inline: auto; }
+</style>

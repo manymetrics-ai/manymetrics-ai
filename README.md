@@ -45,7 +45,21 @@ Seven services along one cycle: **Train → Discover → Prioritise → Govern �
 </p>
 
 <p align="center">
-  <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/">Full catalog (EN)</a> · <a href="https://manymetrics-ai.github.io/manymetrics-ai/es/">Catálogo en español</a> · <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/demo/ai-maturity-report/">Sample agent report</a>
+  <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/">Full catalog (EN)</a> · <a href="https://manymetrics-ai.github.io/manymetrics-ai/es/">Catálogo en español</a>
+</p>
+
+<img src="assets/section-deliverables.svg" width="100%" alt="Sample deliverables"/>
+
+What an organisation receives from each consulting service. Fictional data, real format. Click any report to open the full version.
+
+<p>
+  <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/demo/ai-opportunity-radar/"><img src="assets/demo-ai-opportunity-radar.jpg" width="49%" alt="AI Opportunity Radar. Where AI can improve your metrics, in which order, and how ready you are today. Sample with fictional data."/></a>
+  <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/demo/ai-portfolio-report/"><img src="assets/demo-ai-portfolio-report.jpg" width="49%" alt="AI Investment &amp; Strategy Portfolio Report. Which AI initiatives to fund, how much and in which order. Sample with fictional data."/></a>
+</p>
+
+<p>
+  <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/demo/ai-governance-model/"><img src="assets/demo-ai-governance-model.jpg" width="49%" alt="AI Governance Model. Who decides on AI, under which rules, aligned with the EU AI Act. Sample with fictional data."/></a>
+  <a href="https://manymetrics-ai.github.io/manymetrics-ai/en/demo/ai-operating-model/"><img src="assets/demo-ai-operating-model.jpg" width="49%" alt="AI Operating Model. How the company organises itself to take AI into production. Sample with fictional data."/></a>
 </p>
 
 <img src="assets/section-contact.svg" width="100%" alt="Contact"/>

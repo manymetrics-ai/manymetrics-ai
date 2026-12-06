@@ -1,0 +1,162 @@
+---
+// Demo "AI Operating Model": modelo federado, mapa de capacidades, equipo y flujo de la idea al valor.
+interface Props { lang: 'es' | 'en'; D: any; }
+const { lang, D } = Astro.props;
+const L = D[lang];
+
+// Diagrama hub and spoke
+const W = 680, H = 430, cx = W / 2, cy = H / 2 + 4, rx = 250, ry = 158;
+const n = L.units.length;
+const units = L.units.map((u: string, i: number) => {
+  const a = ((-90 + (i * 360) / n) * Math.PI) / 180;
+  return { u, x: cx + rx * Math.cos(a), y: cy + ry * Math.sin(a) };
+});
+const wrap = (s: string, max: number) => {
+  const out: string[] = []; let cur = '';
+  for (const w of s.split(' ')) { if ((cur + ' ' + w).trim().length > max && cur) { out.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); }
+  if (cur) out.push(cur); return out;
+};
+const hubLines = wrap(L.hub, 16);
+const maxTeam = Math.max(...D.team.flat());
+---
+<section class="block">
+  <h2>{L.model_title}</h2>
+  <div class="models">
+    {L.models.map((m: any) => (
+      <div class={`model ${m.id === D.chosen ? 'on' : ''}`}>
+        <div class="m-head"><strong>{m.name}</strong>{m.id === D.chosen && <span class="pill" style="background:#00A396;color:#fff">{L.chosen_label}</span>}</div>
+        <p>{m.text}</p>
+      </div>
+    ))}
+  </div>
+  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={L.hub} class="hub">
+    <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill="none" stroke="#D6DFDE" stroke-dasharray="3 5" />
+    {units.map((p: any) => <line x1={cx} y1={cy} x2={p.x} y2={p.y} stroke="#00A396" stroke-width="1.6" stroke-dasharray="6 5" />)}
+    <circle cx={cx} cy={cy} r="96" fill="#0E2A38" />
+    <circle cx={cx} cy={cy} r="104" fill="none" stroke="#00A396" stroke-width="1.5" />
+    {hubLines.map((l: string, i: number) => (
+      <text x={cx} y={cy - 30 + i * 18 - (hubLines.length - 2) * 9} text-anchor="middle" font-size="15" font-weight="700" fill="#F4F1EA">{l}</text>
+    ))}
+    {L.hub_items.map((h: string, i: number) => (
+      <text x={cx + (i % 2 ? 40 : -40)} y={cy + 24 + Math.floor(i / 2) * 20} text-anchor="middle" font-size="11.5" fill="#7FD9D1">{h}</text>
+    ))}
+    {units.map((p: any) => (
+      <g>
+        <rect x={p.x - 82} y={p.y - 24} width="164" height="48" rx="6" fill="#FFFFFF" stroke="#0E2A38" stroke-width="1.3" />
+        <circle cx={p.x - 64} cy={p.y} r="7" fill="#00A396" />
+        <text x={p.x - 50} y={p.y + 5} font-size="13.5" font-weight="600" fill="#0E2A38">{p.u}</text>
+      </g>
+    ))}
+  </svg>
+  <p class="legend"><span><i style="background:#0E2A38"></i>{L.hub}</span><span><i style="background:#00A396"></i>{L.spoke_label}</span></p>
+</section>
+
+<section class="block">
+  <h2>{L.capabilities_title}</h2>
+  <div class="caps">
+    {L.domains.map((d: any, i: number) => (
+      <div class="dom">
+        <h3>{d.name}</h3>
+        <ul>
+          {d.items.map((it: string, j: number) => {
+            const [now, tgt] = D.levels[i][j];
+            return (
+              <li>
+                <span>{it}</span>
+                <span class="lv" title={`${L.now_label} ${now} · ${L.target_label} ${tgt}`}>
+                  {[1, 2, 3, 4].map((k) => <i class={k <= now ? 'now' : k <= tgt ? 'tgt' : ''}></i>)}
+                </span>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    ))}
+  </div>
+  <p class="legend"><span><i class="sq" style="background:#0E2A38"></i>{L.now_label}</span><span><i class="sq" style="background:#fff;border:1.5px solid #00A396"></i>{L.target_label}</span></p>
+</section>
+
+<section class="block grid-2 op2">
+  <div>
+    <h2>{L.team_title}</h2>
+    <ul class="team">
+      {L.roles.map((r: string, i: number) => {
+        const [a, b] = D.team[i];
+        return (
+          <li>
+            <span class="rn">{r}</span>
+            <span class="tb">
+              <i class="later" style={`width:${(b / maxTeam) * 100}%`}></i>
+              <i class="today" style={`width:${(a / maxTeam) * 100}%`}></i>
+            </span>
+            <span class="mono">{a} → {b}</span>
+          </li>
+        );
+      })}
+    </ul>
+    <p class="legend"><span><i class="sq" style="background:#0E2A38"></i>{L.today_label}</span><span><i class="sq" style="background:#9FE0D9"></i>{L.later_label}</span></p>
+  </div>
+  <div>
+    <h2>{L.phases_title}</h2>
+    <ol class="phases">{L.phases.map((p: any) => <li><span class="when">{p.when}</span><p>{p.what}</p></li>)}</ol>
+  </div>
+</section>
+
+<section class="block">
+  <h2>{L.flow_title}</h2>
+  <ol class="flow">
+    {L.flow.map((f: any, i: number) => (
+      <li><span class="mono k">0{i + 1}</span><strong>{f.step}</strong><span class="ow">{f.owner}</span><span class="mono tm">{f.time}</span></li>
+    ))}
+  </ol>
+</section>
+
+<style>
+  .models { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin-bottom: 1.5rem; }
+  .model { padding: 1rem 1.1rem; background: #fff; border: 1px solid var(--ln); border-radius: 4px; display: grid; gap: .4rem; align-content: start; opacity: .75; }
+  .model.on { opacity: 1; border: 2px solid var(--teal); background: #F2FBFA; }
+  .m-head { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
+  .model p { font-size: .86rem; color: var(--mut); }
+  .hub { max-width: 760px; margin-inline: auto; }
+
+  .caps { display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; }
+  .dom { background: #fff; border: 1px solid var(--ln); border-radius: 4px; overflow: hidden; }
+  .dom h3 { font-family: var(--f-body); font-size: .86rem; font-weight: 600; background: var(--ink); color: #F4F1EA; padding: .7rem .9rem; }
+  .dom ul { margin: 0; padding: .4rem .9rem .8rem; list-style: none; display: grid; }
+  .dom li { display: grid; gap: .4rem; padding: .55rem 0; border-bottom: 1px solid #EEF2F2; font-size: .86rem; }
+  .dom li:last-child { border-bottom: 0; }
+  .lv { display: flex; gap: 3px; }
+  .lv i { flex: 1; height: 8px; border-radius: 2px; background: #EEF2F2; }
+  .lv i.now { background: var(--ink); }
+  .lv i.tgt { background: #fff; box-shadow: inset 0 0 0 1.5px var(--teal); }
+
+  .op2 { grid-template-columns: 1.2fr 1fr; }
+  .team { margin: 0; padding: 0; list-style: none; display: grid; gap: .75rem; }
+  .team li { display: grid; grid-template-columns: 170px 1fr 52px; gap: .8rem; align-items: center; font-size: .88rem; }
+  .tb { position: relative; height: 16px; background: #F1F4F3; border-radius: 2px; }
+  .tb i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 2px; }
+  .tb .later { background: #9FE0D9; }
+  .tb .today { background: var(--ink); }
+  .team .mono { font-size: .8rem; text-align: right; }
+  .phases { margin: 0; padding: 0; list-style: none; display: grid; gap: 0; border-left: 2px solid var(--ln); }
+  .phases li { padding: 0 0 1.2rem 1.2rem; position: relative; display: grid; gap: .3rem; font-size: .92rem; }
+  .phases li::before { content: ""; position: absolute; left: -7px; top: .2rem; width: 12px; height: 12px; border-radius: 50%; background: var(--paper); border: 2px solid var(--teal); }
+  .phases li:last-child::before { background: var(--teal); }
+
+  .flow { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: .6rem; counter-reset: s; }
+  .flow li { position: relative; display: grid; gap: .3rem; align-content: start; padding: 1rem .9rem; background: #fff; border: 1px solid var(--ln); border-top: 3px solid var(--teal); border-radius: 4px; }
+  .flow li:not(:last-child)::after { content: "→"; position: absolute; right: -.62rem; top: 1rem; color: var(--teal-d); font-size: .9rem; background: var(--paper); line-height: 1; }
+  .flow .k { font-size: .7rem; color: var(--teal-d); }
+  .flow strong { font-size: .95rem; }
+  .flow .ow { font-size: .82rem; color: var(--mut); }
+  .flow .tm { font-size: .74rem; color: var(--ink); background: var(--mint); padding: .15em .45em; border-radius: 3px; justify-self: start; }
+  @media (max-width: 900px) {
+    .caps { grid-template-columns: repeat(2, 1fr); }
+    .flow { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (max-width: 640px) {
+    .models, .caps, .op2 { grid-template-columns: 1fr; }
+    .flow { grid-template-columns: 1fr 1fr; }
+    .team li { grid-template-columns: 1fr 1fr 44px; }
+  }
+</style>

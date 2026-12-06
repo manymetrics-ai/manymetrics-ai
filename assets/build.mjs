@@ -233,6 +233,9 @@ function readme() {
   const social = P.social.filter((s) => s.url && s.url !== 'TODO').map((s) => link(s.logo, s.label, s.url));
   social.push(link('email', 'Email', `mailto:${P.email}`), link('catalog', 'Services', P.catalog));
   const svc = P.services.map((s) => `<a href="${P.catalog}en/services/${s.id}/"><img src="assets/service-${s.id}.svg" width="49%" alt="${esc(s.title)}"/></a>`);
+  const dv = (P.deliverables || []).map((d) => `<a href="${P.catalog}en/demo/${d.id}/"><img src="assets/demo-${d.id}.jpg" width="49%" alt="${esc(d.title)}. ${esc(d.line)} Sample with fictional data."/></a>`);
+  const deliv = [];
+  for (let i = 0; i < dv.length; i += 2) deliv.push(`<p>\n  ${dv[i]}\n  ${dv[i + 1] || ''}\n</p>`);
   const rows = [];
   for (let i = 0; i < svc.length; i += 2) rows.push(`<p>\n  ${svc[i]}\n  ${svc[i + 1] || ''}\n</p>`);
   const md = `<!-- README generado por assets/build.mjs a partir de assets/profile.json. Edita el JSON y vuelve a generar. -->
@@ -259,8 +262,14 @@ Seven services along one cycle: **Train → Discover → Prioritise → Govern �
 ${rows.join('\n\n')}
 
 <p align="center">
-  <a href="${P.catalog}en/">Full catalog (EN)</a> · <a href="${P.catalog}es/">Catálogo en español</a> · <a href="${P.catalog}en/demo/ai-maturity-report/">Sample agent report</a>
+  <a href="${P.catalog}en/">Full catalog (EN)</a> · <a href="${P.catalog}es/">Catálogo en español</a>
 </p>
+
+<img src="assets/section-deliverables.svg" width="100%" alt="Sample deliverables"/>
+
+What an organisation receives from each consulting service. Fictional data, real format. Click any report to open the full version.
+
+${deliv.join('\n\n')}
 
 <img src="assets/section-contact.svg" width="100%" alt="Contact"/>
 
@@ -275,7 +284,8 @@ hero();
 section('about', '01', 'About');
 section('focus', '02', 'Focus areas');
 section('services', '03', 'Services');
-section('contact', '04', 'Contact');
+section('deliverables', '04', 'Sample deliverables');
+section('contact', '05', 'Contact');
 focus();
 P.services.forEach(card);
 matrix();
